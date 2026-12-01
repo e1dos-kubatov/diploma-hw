@@ -1,0 +1,14 @@
+# Optional PostgreSQL for the "postgres" Spring profile.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: hotelwork
+      POSTGRES_USER: hotelwork
+      POSTGRES_PASSWORD: hotelwork
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
